@@ -109,3 +109,8 @@ Ceramics sip cup that looks like a can
 _2026-11-24T06:38:46.513Z_ · `ceramics`
 
 Tic tac toe set for lab manager with crown, sun, and star
+
+## AR Floor Lines for Parkinsons Navigation
+_2026-12-09T15:01:07.825Z_ · `electronics` · `blocked: time`
+
+An augmented reality app? For meta glasses which projects lines on the floor (ig not really projects but projects into FOV) to allow better navigation for Parkinson’s patients. See https://www.parkinson.org/blog/tips/visual-cues. Build at next hackathon?
