@@ -114,3 +114,8 @@ Tic tac toe set for lab manager with crown, sun, and star
 _2026-12-09T15:01:07.825Z_ · `electronics` · `blocked: time`
 
 An augmented reality app? For meta glasses which projects lines on the floor (ig not really projects but projects into FOV) to allow better navigation for Parkinson’s patients. See https://www.parkinson.org/blog/tips/visual-cues. Build at next hackathon?
+
+## Do Not Be A Spice Monkey
+_2026-12-12T21:45:02.432Z_ · `other` · `blocked: knowledge`
+
+Do not be a spice monkey. Blockers are that I don’t have enough experience
