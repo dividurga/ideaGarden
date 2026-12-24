@@ -35,7 +35,7 @@ _2026-07-09T17:55:57.434Z_ · `art` · `blocked: time, materials, knowledge`
 A bag made with old denim. Use the two pairs I don’t wear anymore and turn them into a colour-blocky bag? Don’t have a sewing machine or the time or skill to hand sew it, so maybe do it once im back on campus?
 
 ## Clay Apple Core Jewelry Holder
-_2026-07-09T17:57:48.399Z_ · `ceramics` · `blocked: materials`
+_2026-07-09T17:57:48.399Z_ · `ceramics` · `completed: https://divija.info/ceramics/#jp-carousel-6170`
 
 An Apple core jewelry holder out of clay. Basically upgrade my existing Apple core to have a worm or a longer stem so that I can store my rings. I’ll make it when I have access to the studio again
 
@@ -59,22 +59,6 @@ _2026-07-28T20:46:18.581Z_ · `ceramics`
 
 A hairpin with hairpiece typa thing out of ceramic. Use the hares fur glaze. Maybe a fish. Or a cat. Or a skull
 
-
-## Education Website Using AI Coding Tools
-_2026-09-08T00:23:13.000Z_ · `other` · `blocked: technical`
-
-A cool idea about making a website for education, blocked by access to ai coding tools
-
-## Beach Themed Mug with Shells
-_2026-09-10T23:56:44.337Z_ · `ceramics`
-
-A ceramics mug that is beach themed. Creamy white base with an overlapping coat of shio blue with shells and starfish made using underglaze and wax resist combos
-
-## Ceramic mug self-portrait
-_2026-09-11T01:03:45.381Z_ · `ceramics`
-
-A ceramics mug that looks like me. Make out of brown clay because lol. See female alchemy’s work
-
 ## Whale Lamp With Light Holes
 _2026-09-11T18:55:38.609Z_ · `art`
 
@@ -85,13 +69,8 @@ _2026-09-25T07:10:07.186Z_ · `ceramics`
 
 A frog lamp with the throat part made of porcelain for a translucent t finish. This is where the bulb goes
 
-## Ceramic Converse that looks drawn
-_2026-11-24T06:36:58.584Z_ · `ceramics` · `blocked: time`
-
-Ceramics converse but looks like a drawing. Blocked by time
-
 ## Ceramics Alarm Clock
-_2026-11-24T06:37:18.610Z_ · `ceramics`
+_2026-11-24T06:37:18.610Z_ · `ceramics` · `completed: https://youtube.com/shorts/EFCVqJ5QYvw`
 
 Ceramics alarm clock
 
@@ -101,14 +80,10 @@ _2026-11-24T06:37:35.660Z_ · `ceramics`
 Ceramics architecture lamp
 
 ## Ceramic Can Sip Cup
-_2026-11-24T06:38:03.861Z_ · `ceramics`
+_2026-11-24T06:38:03.861Z_ · `ceramics` · `completed: https://divija.info/gallery-2/#jp-carousel-6756`
 
 Ceramics sip cup that looks like a can
 
-## Tic Tac Toe Set for Lab Manager
-_2026-11-24T06:38:46.513Z_ · `ceramics`
-
-Tic tac toe set for lab manager with crown, sun, and star
 
 ## AR Floor Lines for Parkinsons Navigation
 _2026-12-09T15:01:07.825Z_ · `electronics` · `blocked: time`
