@@ -40,6 +40,7 @@
     }
 
     header, #field { position: relative; z-index: 1; }
+    header { z-index: 2; }
 
     header {
       text-align: center;
@@ -356,7 +357,7 @@
     // A bright lime, deliberately far from the stem's dark green and the
     // background hills' muted greens, so the caterpillar reads distinctly.
     const CATERPILLAR_GREEN = "#c3e05c";
-    const FLOWER_SCALE = 0.55;
+    const FLOWER_SCALE = 0.4125;
     const FLOWER_TYPES = ["ring", "ring-outward", "bottom-cluster", "big-rhombus"];
     let STEM_CURVES = {};
     let PETAL_PIVOTS = {};
@@ -828,10 +829,14 @@
         const el = buildFlower(idea);
         const halfWidth = (parseFloat(el.style.width) || 100) / 2;
 
+        // Also keep the flower's top inside the field so it never rises over the header.
+        const plantHeight = parseFloat(el.style.height) || 0;
+        const flowerMaxBottom = Math.max(0, Math.min(maxBottomPercent, ((fieldHeight - plantHeight) / fieldHeight) * 100));
+
         let leftPercent, bottomPercent, xPx, yPx, tries = 0;
         do {
           leftPercent = 2 + rng() * 88;
-          bottomPercent = rng() * maxBottomPercent; // scattered, but never above the hill's horizon
+          bottomPercent = rng() * flowerMaxBottom; // scattered, but never above the hill's horizon
           xPx = (leftPercent / 100) * fieldWidth;
           yPx = (bottomPercent / 100) * fieldHeight;
           tries++;
